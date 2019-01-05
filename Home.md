@@ -6,9 +6,11 @@
 * [lua语言](http://www.lua.org)
 
 ## 设计目标
-* 隐藏底层，专注业务
+* 淡化底层，专注业务
 * 简洁，易于使用
 
 ## 如何使用
 * [HelloWorld](https://github.com/sundream/ggApp/wiki/HelloWorld)
 * [进阶使用](https://github.com/sundream/ggApp/wiki/进阶使用)
+
+## [FQA](https://github.com/sundream/ggApp/wiki/FAQ)
