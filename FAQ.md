@@ -18,5 +18,5 @@
   cd ~/ggApp/tools/script
   python import_servers.py --appid=appid --config=servers.config
   ```
-* ggApp-ansible部署时提示`/usr/bin/ssh-copy-id: ERROR: ssh: connect to host 127.0.0.1 port 22: Connection refused`
+* ggApp-ansible部署时提示`/usr/bin/ssh-copy-id: ERROR: ssh: connect to host 127.0.0.1 port 22: Connection refused`  
   这可能是因为本地没有开启sshd服务，如ubuntu下可以`sudo apt intall ssh`来安装
